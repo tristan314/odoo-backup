@@ -1,0 +1,8 @@
+# Local configuration (contains machine-specific paths)
+config.sh
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
